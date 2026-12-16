@@ -26,6 +26,7 @@
   - [机器学习](note/机器学习.md)
   - [信号与系统](note/信号与系统.md)
   - [毛概](note/毛概.md)
+  - [操作系统](note/操作系统原理.md)
 - [🧠 算法专栏](/algorithm/)
   - [算法学习笔记](/algorithm/算法学习笔记.md)
   - [STL 宝典](/algorithm/stdc++.md)
